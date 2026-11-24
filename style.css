@@ -7,10 +7,11 @@
 }
 
 body {
-	  background:	            #000014;
+	  background:	            #d1d1d1;
 
 	  font-family:		        "JetBrains Mono", monospace;
-	  color:			            #FFF8E7;
+	  color:			            #444444;
+
 
 	  display: 		            flex;
 	  flex-direction: 	      column;
@@ -48,14 +49,11 @@ a {
 .asciiArt {
     line-height:            1;
     font-size:              30px;
-    text-shadow:            0px 0px 15px rgba(55,155,255,0.25);
-
 }
 
 .asciiText {
     line-height:            0.5;
     font-family: 		        "JetBrains Mono", monospace;
-    text-shadow:            0px 0px 15px rgba(55,155,255,0.25);
 }
 
 .aboutSection {
@@ -82,7 +80,7 @@ a {
     font-size:              20px;
     padding-bottom:         8px;
     padding-left:           12px;
-    border-bottom:          1px solid rgba(210,230,255,0.2);
+    border-bottom:          1px solid #303030;
     font-weight:            bold;
 }
 
@@ -95,11 +93,11 @@ a {
 	  align-items:	        	center;
 	  justify-content:	      flex-start;
     text-align:             justify;
-	  border:			            1px solid rgba(210,230,255,0.2);
+	  border:			            2px solid #303030;
+    border-bottom:			    5px solid #303030;
     border-radius:          10px;
-	  background-color:	      rgba(0,0,0,0.25);
-	  color:			            #fff;
-    box-shadow:             0 0 10px rgba(55,155,255,0.075);
+	  background-color:	      #dbdbdb;
+	  color:			            #303030;
 }
 
 .linksContainer {
@@ -120,10 +118,6 @@ a {
 	  justify-content:  	    center;
 }
 
-.projectsSectionTitle {
-    text-shadow:            0px 0px 15px rgba(55,155,255,0.25);
-}
-
 .projectsContainer {
     padding:                30px;
 	  display:		            grid;
@@ -140,17 +134,18 @@ a {
 	  flex-direction: 	      column;
 	  align-items:	        	center;
 	  justify-content:	      flex-start;
-	  border:			            1px solid rgba(210,230,255,0.2);
+	  border:			            2px solid #303030;
+    border-bottom:			    4px solid #303030;
     border-radius:          10px;
-	  background-color:     	rgba(0,0,0,0.25);
-	  color:			            #fff;
-    box-shadow:             0 0 10px rgba(55,155,255,0.075);
+	  background-color:       #dbdbdb;
+	  color:			            #303030;
 }
 
 .projectsHeader {
 	  display: 		            flex;
 	  flex-direction: 	      horizontal;
 	  justify-content:	      space-between;
+    align-items:            center;
 	  width: 			            400px;
 	  height: 		            45px;
 	  box-sizing: 		        border-box;
@@ -159,36 +154,47 @@ a {
 
 .projectsTitle {
 	  width: 			            250px;
-	  color:			            rgba(255,250,220,1)
+    font-weight:            bold;
+	  color:			            #303030;
+}
+
+.statusContainer {
+    display: 		            flex;
+    flex-direction:         row;
+    align-items:            center;
+    justify-content:        center;
+	  text-align:	          	right;
+	  width:		            	auto;
+    border-radius:          50px;
+	  height:			            18px;
+	  background-color: 			#303030;
+    color:                  #dbdbdb;
+    gap:                    6px;
+	  padding-inline: 		    8px;
+	  padding-block:   	      2px;
 }
 
 .openSource,
 .closedSource,
 .inDevelopment,
 .inactive {
-	  display: 		            flex;
-	  text-align:	          	right;
-	  width:		            	auto;
-	  height:			            18px;
-	  color: 			            #0C0C0F;
-	  font-weight: 		        bold;
-	  padding-left: 		      2px;
-	  padding-right: 		      2px;
-	  padding-bottom: 	      1px;
+    width: 10px;
+    height: 10px;
+    border-radius: 5px;
 }
 
 .openSource {
-	  background-color:	      rgba(15,255,125,1);
+	  background-color:	      #63ff02;
 
 }
 
 .closedSource {
-	  background-color:     	rgba(255,125,25,1);
+	  background-color:     	#ff6f02;
 
 }
 
 .inDevelopment {
-    background-color:       rgba(80,190,255,1);
+    background-color:       #02aaff;
 }
 
 .inactive {
@@ -198,7 +204,6 @@ a {
 .projectsThumbnail {
 	  width:			            402px;
 	  height:			            263px;
-	  background-color:	      #fff;
 }
 
 .projectsDescription {
@@ -206,7 +211,7 @@ a {
 	  text-align: 		        justify;
 	  padding-left: 	      	12px;
 	  padding-right: 		      12px;
-	  color:			            rgba(200,190,190,1);
+	  color:			            #303030;
 
 }
 
