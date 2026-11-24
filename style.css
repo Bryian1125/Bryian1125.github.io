@@ -118,6 +118,14 @@ a {
 	  justify-content:  	    center;
 }
 
+html {
+    scrollbar-width: none;        /* Firefox, and Chrome 121+ */
+}
+
+html::-webkit-scrollbar {
+    display: none;                /* older Chrome, Safari */
+}
+
 .projectsContainer {
     padding:                30px;
 	  display:		            grid;
