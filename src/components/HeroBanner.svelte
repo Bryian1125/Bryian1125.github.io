@@ -51,11 +51,11 @@ onMount(() => {
 
 <!-- Component stuff -->
 <div class = "flex flex-col items-center justify-center w-full min-h-64 pt-48">
-    <pre id = "animatedAscii" class = "text-3xl leading-none animate">
+    <pre id = "animatedAscii" class = "text-2xl leading-none animate">
 {frameState ? frame1 : frame2}
     </pre>
 
-    <pre class ="text-s leading-[0.55]">
+    <pre class ="text-xs leading-[0.55]">
      ██╗       ██████╗ ██████╗ ██╗ █████╗ ███╗   ██╗     █████╗ ███████╗ █████╗ ██████╗ ██████╗  █████╗  ██████╗  █████╗ 
 
      ██║       ██╔══██╗██╔══██╗██║██╔══██╗████╗  ██║    ██╔══██╗╚══███╔╝██╔══██╗██╔══██╗██╔══██╗██╔══██╗██╔════╝ ██╔══██╗
@@ -69,11 +69,11 @@ onMount(() => {
  ╚════╝ ╚═╝    ╚═════╝ ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝    ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝
     </pre>
 
-    <p class = "text-2xl font-bold">
+    <p class = "text-xl font-bold">
         Software Developer, Space Nerd
     </p>
 
-    <p class ="text-2xl font-bold text-justify w-200 py-20">
+    <p class ="text-lg font-bold text-justify w-3xl py-20">
         2nd year B.Sc Software Engineering student from Central Philippine University with a deep interest in space science. Currently diving into systems engineering & web development
     </p>
 </div>
