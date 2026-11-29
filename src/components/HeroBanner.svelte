@@ -1,3 +1,4 @@
+<!-- scripts -->
 <script lang="ts">
 import { onMount } from 'svelte';
 import '../routes/layout.css'
@@ -21,20 +22,37 @@ const frame2=
     ██          ██
   ██              ██`;
 
-let state = $state(true);
+let frameState = $state(true);
 
 onMount(() => {
     const timer = setInterval(() => {
-        state = !state;
+        frameState = !frameState;
     }, 500);
 
     return () => clearInterval(timer);
 });
 </script>
 
-<div class = "flex flex-col items-center justify-center w-full min-h-64">
-    <pre id = "animatedAscii" class = "text-3xl leading-none">
-{state ? frame1 : frame2}
+<!-- style -->
+<style>
+    .animate {
+        animation: moveUpDown 2.5s ease-in-out infinite;
+    }
+
+    @keyframes moveUpDown {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-20px);
+        }
+    }
+</style>
+
+<!-- Component stuff -->
+<div class = "flex flex-col items-center justify-center w-full min-h-64 pt-48">
+    <pre id = "animatedAscii" class = "text-3xl leading-none animate">
+{frameState ? frame1 : frame2}
     </pre>
 
     <pre class ="text-s leading-[0.55]">
@@ -50,4 +68,12 @@ onMount(() => {
 
  ╚════╝ ╚═╝    ╚═════╝ ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝    ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝
     </pre>
+
+    <p class = "text-2xl font-bold">
+        Software Developer, Space Nerd
+    </p>
+
+    <p class ="text-2xl font-bold text-justify w-200 py-20">
+        2nd year B.Sc Software Engineering student from Central Philippine University with a deep interest in space science. Currently diving into systems engineering & web development
+    </p>
 </div>
