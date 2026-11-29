@@ -50,7 +50,7 @@ onMount(() => {
 </style>
 
 <!-- Component stuff -->
-<div class = "flex flex-col items-center justify-center w-full min-h-64 pt-48">
+<div class = "flex flex-col items-center justify-center w-full min-h-64 pt-30">
     <pre id = "animatedAscii" class = "text-2xl leading-none animate">
 {frameState ? frame1 : frame2}
     </pre>
