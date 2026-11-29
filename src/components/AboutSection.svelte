@@ -8,23 +8,33 @@ onMount(() => GithubCalendar(".calendar", "bryian1125", { responsive: true }))
 </script>
 
 <style>
-:global(.calendar .contrib-column) { display: none; }
-:global(.sr-only) { display: none; }
-:global(.calendar a[href^="#year-link"]) { display: none; }
-:global(.calendar) { min-height: 0; padding-bottom: 0; margin-bottom: 0; }
-:global(.contribution-graph-legend-level-1) { border-radius: 5px; }
+
+    .calendar :global(table) { width: 100%; height: 100px; border-collapse: separate;  border-spacing: 1px; }
+    .calendar :global(td) { height: auto; }
+    .calendar :global(.contrib-column) { display: none; }
+    .calendar :global(.sr-only) { display: none; }
+
+    .calendar :global(a[href^="#year-link"]) { display: none; }
+
+    .calendar :global([data-level="0"]) { background-color: #bfbfbf !important; }
+    .calendar :global([data-level="1"]) { background-color: #6cfc05 !important; }
+    .calendar :global([data-level="2"]) { background-color: #54c403 !important; }
+    .calendar :global([data-level="3"]) { background-color: #419b01 !important; }
+    .calendar :global([data-level="4"]) { background-color: #357c02 !important; }
+    .calendar :global(.ContributionCalendar-day) {border-radius: 5px;}
+
+    .calendar { min-height: 0; padding-bottom: 0; margin-bottom: 0; }
 </style>
 
-<section class = "flex flex-row h-100 justify-center items-center gap-4 pb-10">
-    <!-- github languages -->
-    <div class = "h-full w-full borders p-2 mx-120">
-        <p class ="text-2xl">>CONTRIBUTIONS_</p>
-        <div class = "calendar">
-        </div>
-        <p class ="text-2xl">>TOP LANGUAGES_</p>
-        <p>Top 5 Languages from my github by %</p>
-        <div class = "">
+<section class = "flex flex-col h-65 w-3xl justify-center p-4 gap-0 borders">
 
+    <div class = "h-full w-full">
+        <p class ="text-2xl">>CONTRIBUTIONS_</p>
+        <div class = "calendar font-bold ">
         </div>
+    </div>
+    <div class ="h-full w-full">
+        <p class ="text-2xl">>LANGUAGES_</p>
+        <div class="h-xl w-full"></div>
     </div>
 </section>
