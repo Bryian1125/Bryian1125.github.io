@@ -7,8 +7,7 @@
         "Img": "/assets/nosignal.gif",
         "Desc": "Website built during my service in the university publication, built with Next.js, TypeScript, & Tailwind, while utilizing a Headless WordPress setup hosted on a Hostinger server.",
         "Tech": [
-            "TypeScript",
-            "Tailwind",
+            "TS",
             "Next.js",
             "WordPress"
         ]
@@ -22,9 +21,8 @@
         "Img": "/assets/nosignal.gif",
         "Desc": "2D Keplerian astrophysics simulator built on svelte. Originally a small project to teach myself basic astrophysics, now is being developed as a tool to teach children about space science and astrophysics",
         "Tech": [
-            "TypeScript",
-            "Tailwind",
-            "Svelte"
+            "TS",
+            "SvelteKit"
         ]
     },
 
@@ -36,8 +34,7 @@
         "Img": "/assets/aprsaf.gif",
         "Desc": "Asia Pacific Research Space Agency Forum (APRSAF) 2026 submission, space mission simulator built for the visually impaired, utilizing haptic and auditory feedback. Proof of Concept",
         "Tech": [
-            "TypeScript",
-            "Tailwind",
+            "TS",
             "Next.js"
         ]
     }
