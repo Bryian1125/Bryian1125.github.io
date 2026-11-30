@@ -2,9 +2,8 @@
     {
         "Title": "The Central Echo",
         "Type": "CS",
-        "Repo": "",
         "Url": "https://central-echo-site-six.vercel.app/",
-        "Img": "/assets/nosignal.gif",
+        "Img": "/assets/centralechosite.png",
         "Desc": "Website built during my service in the university publication, built with Next.js, TypeScript, & Tailwind, while utilizing a Headless WordPress setup hosted on a Hostinger server.",
         "Tech": [
             "TS",
@@ -16,8 +15,7 @@
     {
         "Title": "Kepla",
         "Type": "OS",
-        "Repo": "",
-        "Url": "",
+        "Url": "https://github.com/Bryian1125/kepla",
         "Img": "/assets/nosignal.gif",
         "Desc": "2D Keplerian astrophysics simulator built on svelte. Originally a small project to teach myself basic astrophysics, now is being developed as a tool to teach children about space science and astrophysics",
         "Tech": [
@@ -28,16 +26,40 @@
 
     {
         "Title": "Mission Beyond Vision",
-        "Type": "OS",
-        "Repo": "",
-        "Url": "",
-        "Img": "/assets/aprsaf.gif",
-        "Desc": "Asia Pacific Research Space Agency Forum (APRSAF) 2026 submission, space mission simulator built for the visually impaired, utilizing haptic and auditory feedback. Proof of Concept",
+        "Type": "CS",
+        "Url": "https://missionbeyondvision.vercel.app/",
+        "Img": "/assets/missionbeyondvision.png",
+        "Desc": "Asia Pacific Research Space Agency Forum (APRSAF) 2026 submission, space mission simulator built for the visually impaired, utilizing haptic and auditory feedback. Proof of Concept & still in continuous development, planned features are a full interactive story, and additional ",
         "Tech": [
             "TS",
             "Next.js"
         ]
+    },
+
+    {
+        "Title": "HabitatOS",
+        "Type": "OS",
+        "Url": "https://github.com/Bryian1125/HabitatOS",
+        "Img": "/assets/habitatos.png",
+        "Desc": "Analog astronaut mission resource tracker - proof of concept. Built as a class project for my SE 2142 class. Planned refactor & rebuild to further render the systems features. End goal is a usable open source mission coordinator for analog astronaut research to succeed current vibe-coded solutions",
+        "Tech": [
+            "Dart",
+            "Flutter"
+        ]
+    },
+
+    {
+        "Title": "Caresync",
+        "Type": "OS",
+        "Url": "https://github.com/ohimeee/Hospital-Bed-Patient-Triage-System",
+        "Img": "/assets/caresync.png",
+        "Desc": "Basic CRUD application built as a hospital bed management and patient triage system. Features include adding and managing patients, assigning and releasing beds, automated billing, and other administrative functionality. Developed as a team project during our freshman year for our SE-1243 class. ",
+        "Tech": [
+            "TS"
+        ]
     }
+
+
 
 
 ]

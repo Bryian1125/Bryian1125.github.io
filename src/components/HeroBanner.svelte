@@ -74,6 +74,6 @@ onMount(() => {
     </p>
 
     <p class ="text-lg font-bold text-justify w-3xl py-20">
-        2nd year B.Sc Software Engineering student from Central Philippine University with a deep interest in space science. Currently diving into systems engineering & web development
+        2nd year B.Sc Software Engineering student from Central Philippine University with a deep interest in space science. Currently diving into systems engineering, web development, & aerospace applications.
     </p>
 </div>

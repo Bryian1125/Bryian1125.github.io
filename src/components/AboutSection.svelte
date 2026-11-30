@@ -20,7 +20,7 @@ onMount(() => GithubCalendar(".calendar", "bryian1125", { responsive: true }))
 
     .calendar :global(*) { font-family: "Roboto Mono", monospace !important; }
     .calendar :global([data-level="0"]) { background-color: #bfbfbf !important; }
-    .calendar :global([data-level="1"]) { background-color: #85e804 !important; }
+    .calendar :global([data-level="1"]) { background-color: #79d304 !important; }
     .calendar :global([data-level="2"]) { background-color: #6fc103 !important; }
     .calendar :global([data-level="3"]) { background-color: #419b01 !important; }
     .calendar :global([data-level="4"]) { background-color: #357c02 !important; }
@@ -33,8 +33,8 @@ onMount(() => GithubCalendar(".calendar", "bryian1125", { responsive: true }))
 
     <div class = "h-full w-full pb-2">
         <div class = "flex flex-row justify-between items-center">
-            <p class ="text-xl">>CONTRIBUTIONS</p>
-            <a class ="text-md" href = "https://github.com/Bryian1125" target="_blank" rel="noopener noreferrer">[GITHUB PROFILE]</a>
+            <p class ="text-md font-bold">>GITHUB STATS</p>
+            <a class ="text-md font-bold" href = "https://github.com/Bryian1125" target="_blank" rel="noopener noreferrer">[PROFILE]</a>
         </div>
         <div class = "calendar font-bold">
         </div>
