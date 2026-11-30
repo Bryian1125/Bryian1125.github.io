@@ -9,7 +9,7 @@ onMount(() => GithubCalendar(".calendar", "bryian1125", { responsive: true }))
 
 <style>
 
-    .calendar :global(table) { width: 100%; height: 100px; border-collapse: separate;  border-spacing: 1px; }
+    .calendar :global(table) { width: 100%; height: 135px; border-collapse: separate;  border-spacing: 1px; }
     .calendar :global(td) { height: auto; }
     .calendar :global(.contrib-column) { display: none; }
     .calendar :global(.sr-only) { display: none; }
@@ -29,7 +29,7 @@ onMount(() => GithubCalendar(".calendar", "bryian1125", { responsive: true }))
     .calendar { min-height: 0; padding-bottom: 0; margin-bottom: 0; }
 </style>
 
-<section class = "flex flex-col h-65 w-3xl justify-center p-2 gap-0 borders">
+<section class = "flex flex-col h-50 w-full justify-center p-2 mb-10 gap-0 borders">
 
     <div class = "h-full w-full pb-2">
         <div class = "flex flex-row justify-between items-center">
@@ -38,9 +38,5 @@ onMount(() => GithubCalendar(".calendar", "bryian1125", { responsive: true }))
         </div>
         <div class = "calendar font-bold">
         </div>
-    </div>
-    <div class ="h-full w-full">
-        <p class ="text-xl">>LANGUAGES</p>
-        <div class="h-xl w-full"></div>
     </div>
 </section>

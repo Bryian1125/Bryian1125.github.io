@@ -1,8 +1,49 @@
 <script>
-import "../routes/layout.css"
+    import { onMount } from "svelte";
+    import "../routes/layout.css";
+
+    let projects = $state([]);
+
+    onMount(async() => {
+        const response  = await fetch("../src/data/projects.json");
+        projects = await response.json();
+    });
+
+    $effect(() => {console.log(projects)});
 </script>
 
-<div class = "grid grid-cols-3 gap-3 w-full mx-120 justify-center">
-    <div class = "h-md w-sm borders">test</div>
 
+
+<pre class = "text-xs leading-[1.1] mb-10">
+██████╗ ██████╗  ██████╗      ██╗███████╗ ██████╗████████╗███████╗
+██╔══██╗██╔══██╗██╔═══██╗     ██║██╔════╝██╔════╝╚══██╔══╝██╔════╝
+██████╔╝██████╔╝██║   ██║     ██║█████╗  ██║        ██║   ███████╗
+██╔═══╝ ██╔══██╗██║   ██║██   ██║██╔══╝  ██║        ██║   ╚════██║
+██║     ██║  ██║╚██████╔╝╚█████╔╝███████╗╚██████╗   ██║   ███████║
+╚═╝     ╚═╝  ╚═╝ ╚═════╝  ╚════╝ ╚══════╝ ╚═════╝   ╚═╝   ╚══════╝
+</pre>
+<div class = "grid grid-cols-3 w-full gap-3 mb-10">
+    {#each projects as project, i}
+        <div class = "borders">
+            <div class = "flex flex-row justify-between items-center p-2">
+                <p class = "text-sm font-bold">{project.Title}</p>
+                <div class = "flex flex-row text-sm font-bold rounded-full bg-[var(--dark)] text-[var(--foreground)] items-center px-2 gap-1">
+                    <p>{project.Type === 'OS' ? 'SOURCE' : 'SITE'}</p>
+                    <div class = "h-3 w-3 rounded-full {project.Type === 'OS' ? 'bg-lime-400' : 'bg-orange-400'}"></div>
+                </div>
+            </div>
+
+            <img class = "aspect-video object-cover" src ={project.Img}>
+            <div class ="text-sm text-justify p-2">
+                <p class = "line-clamp-4 mask-b-from-60% mask-b-to-100%">{project.Desc.slice(0, 110).concat("...")}</p>
+                <p>[READ MORE]</p>
+            </div>
+
+            <div class = "flex flex-row text-xs gap-2">
+                {#each project.Tech as tech, i}
+                    <p>{tech}</p>
+                {/each}
+            </div>
+        </div>
+    {/each}
 </div>
