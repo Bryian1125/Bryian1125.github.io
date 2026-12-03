@@ -28,11 +28,11 @@
             </div>
             <div class = "flex flex-row gap-2 items-center">
                 live site
-                <div class = "h-2.5 w-2.5 {project.Site === '' ? 'bg-neutral-400' : 'bg-lime-500'} rounded-full"></div>
+                <div class = "h-2.5 w-2.5 {project.Site === '' ? 'bg-neutral-400' : 'bg-lime-400'} rounded-full"></div>
             </div>
             <div class = "flex flex-row gap-2 items-center">
                 documentation
-                <div class = "h-2.5 w-2.5 {project.Docs === '' ? 'bg-neutral-400' : 'bg-lime-500'} rounded-full"></div>
+                <div class = "h-2.5 w-2.5 {project.Docs === '' ? 'bg-neutral-400' : 'bg-lime-400'} rounded-full"></div>
             </div>
         </div>
 
