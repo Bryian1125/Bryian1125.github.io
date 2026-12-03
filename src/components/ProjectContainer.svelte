@@ -8,7 +8,7 @@
         <p class = "text-sm font-bold">{project.Title}</p>
         <div class = "flex flex-row text-sm font-bold rounded-full bg-[var(--dark)] text-[var(--foreground)] items-center px-2 gap-1">
             <p>LIVE</p>
-            <div class = "h-3 w-3 rounded-full {project.Repo === '' ? 'bg-neutral-400' : 'bg-lime-500'}"></div>
+            <div class = "h-3 w-3 rounded-full {project.Repo === '' ? 'bg-neutral-400' : 'bg-lime-400'}"></div>
         </div>
     </div>
 

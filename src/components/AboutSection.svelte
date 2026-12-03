@@ -20,10 +20,10 @@ onMount(() => GithubCalendar(".calendar", "bryian1125", { responsive: true }))
 
     .calendar :global(*) { font-family: "Roboto Mono", monospace !important; }
     .calendar :global([data-level="0"]) { background-color: #bfbfbf !important; }
-    .calendar :global([data-level="1"]) { background-color: #79d304 !important; }
-    .calendar :global([data-level="2"]) { background-color: #6fc103 !important; }
-    .calendar :global([data-level="3"]) { background-color: #419b01 !important; }
-    .calendar :global([data-level="4"]) { background-color: #357c02 !important; }
+    .calendar :global([data-level="1"]) { background-color: #7ccf00 !important; }
+.calendar :global([data-level="2"]) { background-color: #5ea500 !important; }
+.calendar :global([data-level="3"]) { background-color: #497d00 !important; }
+.calendar :global([data-level="4"]) { background-color: #3c6300 !important; }
     .calendar :global(.ContributionCalendar-day) {border-radius: 5px;}
 
     .calendar { min-height: 0; padding-bottom: 0; margin-bottom: 0; }

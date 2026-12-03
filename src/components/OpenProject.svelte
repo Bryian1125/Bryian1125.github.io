@@ -24,7 +24,7 @@
         <div class = "flex flex-row self-stretch h-md text-sm justify-center items-center rounded-full bg-[var(--dark)] text-[var(--foreground)] gap-4 mx-2 mt-2">
             <div class = "flex flex-row gap-2 items-center">
                 repo link
-                <div class = "h-2.5 w-2.5 {project.Repo === '' ? 'bg-neutral-400' : 'bg-neutral-400'} rounded-full"></div>
+                <div class = "h-2.5 w-2.5 {project.Repo === '' ? 'bg-neutral-400' : 'bg-lime-400'} rounded-full"></div>
             </div>
             <div class = "flex flex-row gap-2 items-center">
                 live site
