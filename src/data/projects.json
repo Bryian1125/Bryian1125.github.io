@@ -1,8 +1,10 @@
 [
     {
         "Title": "The Central Echo",
-        "Type": "CS",
-        "Url": "https://central-echo-site-six.vercel.app/",
+        "Status": "CS",
+        "Repo": "",
+        "Site": "https://central-echo-site-six.vercel.app/",
+        "Docs": "N/A",
         "Img": "/assets/centralechosite.png",
         "Desc": "Website built during my service in the university publication, built with Next.js, TypeScript, & Tailwind, while utilizing a Headless WordPress setup hosted on a Hostinger server.",
         "Tech": [
@@ -14,8 +16,10 @@
 
     {
         "Title": "Kepla",
-        "Type": "OS",
-        "Url": "https://github.com/Bryian1125/kepla",
+        "Status": "OS",
+        "Repo": "https://github.com/Bryian1125/kepla",
+        "Site": "N/A",
+        "Docs": "N/A",
         "Img": "/assets/nosignal.gif",
         "Desc": "2D Keplerian astrophysics simulator built on svelte. Originally a small project to teach myself basic astrophysics, now is being developed as a tool to teach children about space science and astrophysics",
         "Tech": [
