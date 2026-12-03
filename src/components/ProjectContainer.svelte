@@ -1,22 +1,15 @@
 
 <script>
-let {project = {
-    Title: "",
-    Type: "",
-    Url: "",
-    Img: "",
-    Desc: "",
-    Tech: [],
-}} = $props();
+    let {project, onclick } = $props();
 </script>
 
-<div class = "borders">
+<div class = "borders" {onclick}>
     <div class = "flex flex-row justify-between items-center p-2">
         <p class = "text-sm font-bold">{project.Title}</p>
-        <a class = "flex flex-row text-sm font-bold rounded-full bg-[var(--dark)] text-[var(--foreground)] items-center px-2 gap-1" rel = "noopener noreferrer" target="_blank" href ={project.Url}>
-            <p>{project.Type === 'OS' ? 'SOURCE' : 'SITE'}</p>
-            <div class = "h-3 w-3 rounded-full {project.Type === 'OS' ? 'bg-lime-400' : 'bg-orange-400'}"></div>
-        </a>
+        <div class = "flex flex-row text-sm font-bold rounded-full bg-[var(--dark)] text-[var(--foreground)] items-center px-2 gap-1">
+            <p>LIVE</p>
+            <div class = "h-3 w-3 rounded-full {project.Repo === '' ? 'bg-neutral-400' : 'bg-lime-500'}"></div>
+        </div>
     </div>
 
     <img class = "aspect-video object-cover" src ={project.Img}>

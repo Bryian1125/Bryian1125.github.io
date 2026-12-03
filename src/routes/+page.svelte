@@ -11,8 +11,8 @@
     import "../routes/layout.css";
 
     let projects = $state(projData);
-
-
+    let selectedProj = $state();
+    let visible = $state(false);
 </script>
 
 <HeroBanner />
@@ -22,7 +22,14 @@
     {#each projects as project, i}
         <ProjectContainer
             project = {project}
+            onclick = {() => (selectedProj = project, visible = !visible)}
         />
     {/each}
 </div>
-<OpenProject />
+
+{#if visible}
+    <OpenProject
+        project = {selectedProj}
+        onclose = {() => visible = false}
+    />
+{/if}
