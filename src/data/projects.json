@@ -4,7 +4,7 @@
         "Status": "CS",
         "Repo": "",
         "Site": "https://central-echo-site-six.vercel.app/",
-        "Docs": "N/A",
+        "Docs": "",
         "Img": "/assets/centralechosite.png",
         "Desc": "Website built during my service in the university publication, built with Next.js, TypeScript, & Tailwind, while utilizing a Headless WordPress setup hosted on a Hostinger server.",
         "Tech": [
