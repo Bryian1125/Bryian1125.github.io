@@ -17,68 +17,67 @@
 .nextjsText,
 .networkingText,
 .batchText {
-	background-color: 			#0C0C0F;
-	font-weight: 		  bold;
-  border-radius:    7px;
-  margin:           2px;
-	padding-inline:   5px;
-  padding-block:    1px;
+	color: #0c0c0f;
+	font-weight: bold;
+	padding-left: 2px;
+	padding-right: 2px;
+	padding-bottom: 1px;
 }
 
 .pythonText {
-	color: 	#6BCBFF;
+	background-color: #6bcbff;
 }
 .typescriptText {
-	color: 	#3FA9FF;
+	background-color: #3fa9ff;
 }
 .rustText {
-	color: 	#DEA584;
+	background-color: #dea584;
 }
 .zigText {
-	color: 	#F7A41D;
+	background-color: #f7a41d;
 }
 .asmText {
-  color: 	#9FB2C7;
+	background-color: #9fb2c7;
 }
 .cssText {
-	color: 	#5e76ff;
+	background-color: #1572b6;
 }
 .javascriptText {
-	color: 	#FFE55C;
+	background-color: #ffe55c;
 }
 .cppText {
-	color: 	#8A7DFF;
+	background-color: #8a7dff;
 }
 .javaText {
-  color: 	#FF9A3D;
+	background-color: #ff9a3d;
 }
 .luaText {
-	color: 	#C07BFF;
+	background-color: #c07bff;
 }
 .reactText {
-	color: 	#61DAFB;
+	background-color: #61dafb;
 }
 .tailwindText {
-	color: 	#5effec;
+	background-color: #38bdf8;
 }
 .oauthText {
-	color: 	#34A853;
+	background-color: #34a853;
 }
 .cloudflareD1Text {
-	color: 	#F48120;
+	background-color: #f48120;
 }
 .googleGeminiText {
-	color: 	#8E75FF;
+	background-color: #8e75ff;
 }
 .googleVisionText {
-	color: 	#4285F4;
+	background-color: #4285f4;
 }
 .nextjsText {
-	color: 	#fff;
+	background-color: #a1a1aa;
 }
 .networkingText {
-	color: 	#00C2A8;
+	background-color: #00c2a8;
 }
 .batchText {
-	color: 	#fff;
+	background-color: #c1c1c1;
 }

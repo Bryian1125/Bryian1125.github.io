@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@theme {
+    --font-sans: "Roboto Mono", monospace;
+}
+
+:root {
+    --background: oklch(88% 0.011 106.6);
+    --foreground: oklch(0.9007 0.007 106.5);
+    --dark: oklch(28.6% 0.016 107.4);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--background);
+    color: var(--dark);
+    margin-left: 20%;
+    margin-right: 20%;
+}
+
+.foreground {
+    background-color: var(--foreground);
+}
+
+.dark {
+    background-color: var(--dark);
+}
+
+
+.borders {
+    border: 2px solid var(--dark);
+    border-bottom: 4px solid var(--dark);
+    border-radius: 10px;
+    background-color: var(--foreground);
+}
