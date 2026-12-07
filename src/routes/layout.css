@@ -27,8 +27,6 @@ body {
     justify-content: center;
     background-color: var(--background);
     color: var(--dark);
-    margin-left: 20%;
-    margin-right: 20%;
 }
 
 .foreground {

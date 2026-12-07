@@ -50,12 +50,12 @@ onMount(() => {
 </style>
 
 <!-- Component stuff -->
-<div class = "flex flex-col items-center justify-center w-full min-h-64 pt-30">
-    <pre id = "animatedAscii" class = "text-2xl leading-none animate">
+<div class = "flex flex-col items-center justify-center w-full pt-30">
+    <pre id = "animatedAscii" class = "text-[clamp(10px,4vw,24px)] leading-none animate">
 {frameState ? frame1 : frame2}
     </pre>
 
-    <pre class ="text-sm leading-[0.55]">
+    <pre class ="text-[clamp(3px,1.1vw,14px)] leading-[0.55]">
      ██╗       ██████╗ ██████╗ ██╗ █████╗ ███╗   ██╗     █████╗ ███████╗ █████╗ ██████╗ ██████╗  █████╗  ██████╗  █████╗ 
 
      ██║       ██╔══██╗██╔══██╗██║██╔══██╗████╗  ██║    ██╔══██╗╚══███╔╝██╔══██╗██╔══██╗██╔══██╗██╔══██╗██╔════╝ ██╔══██╗
@@ -69,11 +69,11 @@ onMount(() => {
  ╚════╝ ╚═╝    ╚═════╝ ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝    ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝
     </pre>
 
-    <p class = "text-xl font-bold">
+    <p class = "text-clamp[(3px,0.6vw,13px)]  font-bold">
         Software Developer, Space Nerd
     </p>
 
-    <p class ="text-lg font-bold text-justify w-3xl py-20">
+    <p class ="text-clamp[(3px,0.6vw,6px)] font-bold text-justify max-w-3xl py-20">
         2nd year B.Sc Software Engineering student from Central Philippine University with a deep interest in space science. Currently diving into systems engineering, web development, & aerospace applications.
     </p>
 </div>

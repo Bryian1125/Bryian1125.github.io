@@ -15,16 +15,20 @@
     let visible = $state(false);
 </script>
 
+
 <HeroBanner />
-<AboutSection />
-<ProjectsHeader />
-<div class = "grid grid-cols-3 w-full gap-3 mb-10">
-    {#each projects as project, i}
-        <ProjectContainer
-            project = {project}
-            onclick = {() => (selectedProj = project, visible = !visible)}
-        />
-    {/each}
+
+<div class = "flex flex-col w-full gap-10 px-[2%] md:px-[10%] lg:px-[20%] items-center">
+    <AboutSection />
+    <ProjectsHeader />
+    <div class = "grid grid-cols-2 lg:grid-cols-3 w-full gap-3 mb-10">
+        {#each projects as project, i}
+            <ProjectContainer
+                project = {project}
+                onclick = {() => (selectedProj = project, visible = !visible)}
+                />
+        {/each}
+    </div>
 </div>
 
 {#if visible}
