@@ -55,7 +55,7 @@ onMount(() => {
 {frameState ? frame1 : frame2}
     </pre>
 
-    <pre class ="text-[clamp(3px,1.1vw,14px)] leading-[0.55]">
+    <pre class ="text-[clamp(5px,1.1vw,14px)] leading-[0.55]">
      ██╗       ██████╗ ██████╗ ██╗ █████╗ ███╗   ██╗     █████╗ ███████╗ █████╗ ██████╗ ██████╗  █████╗  ██████╗  █████╗ 
 
      ██║       ██╔══██╗██╔══██╗██║██╔══██╗████╗  ██║    ██╔══██╗╚══███╔╝██╔══██╗██╔══██╗██╔══██╗██╔══██╗██╔════╝ ██╔══██╗
@@ -69,11 +69,11 @@ onMount(() => {
  ╚════╝ ╚═╝    ╚═════╝ ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝    ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝
     </pre>
 
-    <p class = "text-clamp[(3px,0.6vw,13px)]  font-bold">
+    <p class = "text-clamp[(1px,0.6vw,13px)]  font-bold">
         Software Developer, Space Nerd
     </p>
 
-    <p class ="text-clamp[(3px,0.6vw,6px)] font-bold text-justify max-w-3xl py-20">
+    <p class ="text-clamp[(1px,0.6vw,4px)] font-bold text-justify max-w-3xl py-20 px-5">
         2nd year B.Sc Software Engineering student from Central Philippine University with a deep interest in space science. Currently diving into systems engineering, web development, & aerospace applications.
     </p>
 </div>
