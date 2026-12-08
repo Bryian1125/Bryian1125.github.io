@@ -11,17 +11,17 @@
 
 
     <!-- main -->
-    <div class = "flex flex-col z-2 inset-x-[32%] inset-y-[7%] items-center fixed borders">
+    <div class = "flex flex-col z-2 w-sm lg:w-xl inset-y-[20%] lg:inset-y-[7%] items-center fixed borders">
         <!-- Title -->
         <div class = "flex flex-row w-full h-md text-lg font-bold justify-between items-center px-2 py-1">
-            <p>{project.Title}</p>
+            <p>> {project.Title}</p>
             <button class = "bg-[var(--dark)] text-[var(--foreground)] items-center text-sm px-2 rounded-full" onclick ={onclose}>close ✕</button>
         </div>
 
-        <img class = "aspect-video object-cover" src = {project.Img}>
+        <img class = "aspect-video object-cover" src = {project.Img} alt = {project.Title}>
 
         <!-- Status bar thingy -->
-        <div class = "flex flex-row self-stretch h-md text-sm justify-center items-center rounded-full bg-[var(--dark)] gap-4 mx-2 mt-2">
+        <div class = "flex flex-row self-stretch h-md text-[12px] lg:text-[14px] justify-center items-center rounded-full bg-[var(--dark)] gap-4 mx-2 mt-2">
             <div class = "flex flex-row gap-2 items-center">
                 {#if project.Repo === ""}
                     <p class = "text-neutral-400">[repo link]</p>
