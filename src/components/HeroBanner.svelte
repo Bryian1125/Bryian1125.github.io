@@ -69,11 +69,11 @@ onMount(() => {
  ╚════╝ ╚═╝    ╚═════╝ ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝    ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝
     </pre>
 
-    <p class = "text-clamp[(1px,0.6vw,13px)]  font-bold">
+    <p class = "text-[clamp(12px,1vw,17px)]  font-bold">
         Software Developer, Space Nerd
     </p>
 
-    <p class ="text-clamp[(1px,0.6vw,4px)] font-bold text-justify max-w-3xl py-20 px-5">
+    <p class ="text-[clamp(12px,1vw,15px)] font-bold text-justify max-w-3xl py-20 px-5">
         2nd year B.Sc Software Engineering student from Central Philippine University with a deep interest in space science. Currently diving into systems engineering, web development, & aerospace applications.
     </p>
 </div>
